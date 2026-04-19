@@ -1,0 +1,19 @@
+name: Kapkan
+version: ${project.version}
+main: com.kapkan.KapkanPlugin
+api-version: '1.21'
+description: Invisible bear trap plugin — blinds, weakens, and immobilizes enemies
+
+commands:
+  kapkan:
+    description: Kapkan trap management
+    usage: /kapkan <give|clear|release> [args]
+    permission: kapkan.admin
+
+permissions:
+  kapkan.admin:
+    description: Admin access — give/clear/release traps
+    default: op
+  kapkan.use:
+    description: Permission to place traps
+    default: true
